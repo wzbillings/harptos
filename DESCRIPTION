@@ -1,0 +1,14 @@
+Package: harptos
+Type: Package
+Title: Harptos Calendar Dates
+Version: 0.0.1
+Authors@R: person(
+    "Zane", "Billings",
+    role = c("aut", "cre"),
+    email = "wzbillings@proton.me"
+  )
+Description: More about what it does (maybe more than one line).
+    Continuation lines should be indented.
+License: AGPL (>= 3)
+Encoding: UTF-8
+LazyData: true
